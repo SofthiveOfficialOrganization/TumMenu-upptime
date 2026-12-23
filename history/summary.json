@@ -4,7 +4,7 @@
     "url": "https://tummenu.com",
     "icon": "https://icons.duckduckgo.com/ip3/tummenu.com.ico",
     "slug": "tum-menu-web",
-    "status": "up",
+    "status": "down",
     "uptime": "98.81%",
     "uptimeDay": "82.16%",
     "uptimeWeek": "97.45%",
@@ -12,7 +12,7 @@
     "uptimeYear": "98.81%",
     "time": 2091,
     "timeDay": 13251,
-    "timeWeek": 3803,
+    "timeWeek": 3871,
     "timeMonth": 2347,
     "timeYear": 2091,
     "dailyMinutesDown": {
