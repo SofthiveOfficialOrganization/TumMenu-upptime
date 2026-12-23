@@ -5,15 +5,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/tummenu.com.ico",
     "slug": "tum-menu-web",
     "status": "down",
-    "uptime": "98.81%",
-    "uptimeDay": "82.16%",
-    "uptimeWeek": "97.45%",
-    "uptimeMonth": "99.41%",
-    "uptimeYear": "98.81%",
+    "uptime": "98.75%",
+    "uptimeDay": "69.02%",
+    "uptimeWeek": "95.57%",
+    "uptimeMonth": "98.98%",
+    "uptimeYear": "98.75%",
     "time": 2091,
-    "timeDay": 13251,
+    "timeDay": 16634,
     "timeWeek": 3871,
-    "timeMonth": 2347,
+    "timeMonth": 2363,
     "timeYear": 2091,
     "dailyMinutesDown": {
       "2026-05-14": 54,
@@ -31,7 +31,7 @@
       "2026-11-05": 384,
       "2026-11-14": 62,
       "2026-11-13": 104,
-      "2026-12-23": 77,
+      "2026-12-23": 266,
       "2026-12-22": 179
     }
   }
